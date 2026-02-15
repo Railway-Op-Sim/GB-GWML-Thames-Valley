@@ -1,0 +1,16 @@
+rly_file = "GWML_Thames_Valley.rly"
+ttb_files = [ "GWML_Thames_Valley_2026-02-04.ttb",]
+ssn_files = [ "GWML_Thames_Valley_Initial_Session.ssn",]
+img_files = [ "GWML_Thames_Valley.bmp",]
+doc_files = [ "GWML_Thames_Valley.md",]
+release_date = "2026-02-15"
+version = "1.0.0"
+country_code = "GB"
+factual = true
+description = ""
+year = 2026
+display_name = "Gwml Thames Valley"
+name = "Gwml Thames Valley"
+signal_position = "left"
+author = "Oxalin1"
+contributors = []
